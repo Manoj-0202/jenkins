@@ -1,0 +1,6 @@
+{
+  "jira_key": null,
+  "user_story": "Given I navigate to \"https://pilot.surepay.ndml.in/merchant-online/#/login\"\nAnd I enter \"Hony\" in \"User Id\" field\nAnd I enter \"Vaish@1234\" in \"Password\" field\nAnd I wait for captcha to be entered manually\nAnd I click on \"Sign In\" button\nThen I verify \"Transactions\" is displayed in Home Page\nWhen I click on \"Generate Payment Link\" option\nAnd I select \"Clothes\" in \"Service id\"\nAnd I click on \"GENERATE WEBFORM\" button\nThen I verify \"Add Form\" is displayed\nWhen I enter \"1000\" in \"Amount\" field\nAnd I enter \"manoj\" in \"Payment For\" field\nAnd I enter \"manojmanu3318@gmail.com\" in \"Email\" field\nAnd I enter \"9087678987\" in \"Mobile\" field\nAnd I enter \"Payment\" in \"Notes\" field\nAnd I click on \"Calendar\" icon\nAnd I click \"30\" in the calendar popup\nAnd I click on \"Generate Link\" button",
+  "acceptance_criteria": [],
+  "site_url": "https://pilot.surepay.ndml.in/merchant-online/#/login"
+}

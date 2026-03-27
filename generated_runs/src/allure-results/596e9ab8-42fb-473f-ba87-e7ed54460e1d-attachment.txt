@@ -1,0 +1,18 @@
+Given I navigate to "https://pilot.surepay.ndml.in/merchant-online/#/login"
+And I enter "Hony" in "User Id" field
+And I enter "Vaish@1234" in "Password" field
+And I wait for captcha to be entered manually
+And I click on "Sign In" button
+Then I verify "Transactions" is displayed in Home Page
+When I click on "Generate Payment Link" option
+And I select "Clothes" in "Service id"
+And I click on "GENERATE WEBFORM" button
+Then I verify "Add Form" is displayed
+When I enter "1000" in "Amount" field
+And I enter "manoj" in "Payment For" field
+And I enter "manojmanu3318@gmail.com" in "Email" field
+And I enter "9087678987" in "Mobile" field
+And I enter "Payment" in "Notes" field
+And I click on "Calendar" icon
+And I click "30" in the calendar popup
+And I click on "Generate Link" button
